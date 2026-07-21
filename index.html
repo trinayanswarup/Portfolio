@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Trinayan Swarup — Portfolio</title>
-  <meta name="description" content="Trinayan Swarup portfolio — full-stack AI products, Android apps, backend systems, and practical product engineering." />
+  <meta name="description" content="Trinayan Swarup portfolio — full-stack products, backend systems, Android apps, and AI-assisted engineering." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -415,10 +415,10 @@
         </div>
 
         <h2 class="name">Trinayan Swarup</h2>
-        <div class="role">AI Product Engineer</div>
+        <div class="role">Software Engineer</div>
 
         <p class="side-bio">
-          Computer Engineering student building full-stack products across web, backend, Android, and AI.
+          Computer Engineering student building full-stack products across web, backend, and Android — using AI as a core part of the workflow.
         </p>
 
         <div class="socials">
@@ -490,17 +490,16 @@
 
       <div class="content">
         <section class="section hero" id="home">
-          
-
           <h1>
-            AI Product Engineer<br />
+            Software Engineer<br />
             <span>full-stack, adaptable, product-focused.</span>
           </h1>
 
           <p class="hero-copy">
             I like working on products where the problem matters more than the tool. I can join a project,
             understand what the business needs, learn the stack, and ship something useful without getting
-            stuck on one favorite technology.
+            stuck on one favorite technology. I use AI as a core part of how I build — but I test, debug,
+            and review everything before it ships.
           </p>
 
           <div class="hero-actions">
@@ -516,14 +515,44 @@
             <a class="project-card" href="https://github.com/trinayanswarup/agentflow-studio" target="_blank">
               <div>
                 <h3 class="project-title">AgentFlow Studio</h3>
-                <p class="project-desc">Visual AI workflow builder with a drag-and-drop node editor, multi-LLM execution, Tavily web search, session persistence, and Supabase pgvector RAG.</p>
+                <p class="project-desc">Visual AI workflow builder with a custom execution engine built from scratch — no orchestration framework. SSE streaming, human-pause approval, condition branching, self-correcting retry loops, and RAG (semantic search, document Q&A, PDF-to-workflow import). Built "Ask Agent," an MCP-based debugging assistant that reads real execution traces before answering, and found two live race-condition bugs in the engine itself while being built. Production-hardened with Langfuse tracing, retry/validation/cost-cap guardrails, and 128+ tests plus a 17-case eval regression suite running in CI.</p>
                 <div class="tags">
-                  <span class="tag">Next.js 14</span>
+                  <span class="tag">Next.js</span>
                   <span class="tag">TypeScript</span>
-                  <span class="tag">React Flow</span>
                   <span class="tag">Groq</span>
-                  <span class="tag">Supabase</span>
-                  <span class="tag">pgvector</span>
+                  <span class="tag">Supabase pgvector</span>
+                  <span class="tag">MCP</span>
+                  <span class="tag">Langfuse</span>
+                </div>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+
+            <a class="project-card" href="https://github.com/trinayanswarup/ScanMart-AI" target="_blank">
+              <div>
+                <h3 class="project-title">ScanMart AI</h3>
+                <p class="project-desc">Multi-store retail platform (admin dashboard + public storefront) on a real FastAPI + Postgres backend, with AI-powered product scanning and human-reviewed listing publication. Built atomic, idempotent order processing with database-level row locking, catching and fixing a real race condition where failed stock validation silently reported success. Includes a standalone Python evaluation harness that measured AI extraction accuracy against a labelled image dataset and iteratively improved it through targeted prompt fixes. 70 automated tests.</p>
+                <div class="tags">
+                  <span class="tag">Next.js</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">PostgreSQL</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">NVIDIA Vision AI</span>
+                </div>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+
+            <a class="project-card" href="https://github.com/trinayanswarup/Connecta" target="_blank">
+              <div>
+                <h3 class="project-title">Connecta + Android</h3>
+                <p class="project-desc">Full-stack AI travel eSIM planner with a Go/gqlgen GraphQL backend, Next.js frontend, and Kotlin/Jetpack Compose Android companion app sharing the same backend. Designed the GraphQL schema and Supabase tables for trips, plans, and usage snapshots. Sole engineer from idea to live deployment — caught and fixed 3 AI-assisted implementation bugs through critical review, including CI failures and platform-specific edge cases.</p>
+                <div class="tags">
+                  <span class="tag">Go</span>
+                  <span class="tag">gqlgen</span>
+                  <span class="tag">GraphQL</span>
+                  <span class="tag">Kotlin</span>
+                  <span class="tag">Jetpack Compose</span>
                 </div>
               </div>
               <span class="arrow">↗</span>
@@ -534,42 +563,24 @@
                 <h3 class="project-title">GrowthLab</h3>
                 <p class="project-desc">Competitive growth intelligence tool that finds content and keyword gaps across competitor sites, scores opportunities, and generates AI-assisted growth recommendations using parallel SEO, keyword, monetisation, and CRO agents.</p>
                 <div class="tags">
-                  <span class="tag">Next.js 14</span>
+                  <span class="tag">Next.js</span>
                   <span class="tag">Gemini 2.5 Flash</span>
                   <span class="tag">Tavily</span>
                   <span class="tag">Supabase</span>
-                  <span class="tag">Vercel Cron</span>
                 </div>
               </div>
               <span class="arrow">↗</span>
             </a>
 
-            <a class="project-card" href="https://github.com/trinayanswarup/Connecta" target="_blank">
+            <a class="project-card" href="https://github.com/trinayanswarup/CipherCheck" target="_blank">
               <div>
-                <h3 class="project-title">Connecta + Android</h3>
-                <p class="project-desc">Full-stack AI travel eSIM planner with a Go/gqlgen GraphQL backend and Kotlin Android companion app. Supports trip planning, plan recommendations, purchase sync, and live usage tracking.</p>
-                <div class="tags">
-                  <span class="tag">Go 1.22</span>
-                  <span class="tag">gqlgen</span>
-                  <span class="tag">GraphQL</span>
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Jetpack Compose</span>
-                  <span class="tag">Groq</span>
-                </div>
-              </div>
-              <span class="arrow">↗</span>
-            </a>
-
-            <a class="project-card" href="https://github.com/trinayanswarup/ScanMart-AI" target="_blank">
-              <div>
-                <h3 class="project-title">ScanMart AI</h3>
-                <p class="project-desc">AI-native inventory and storefront platform for small businesses. Turns product scans into structured inventory, draft listings, and automated workflows with human review and execution traces.</p>
+                <h3 class="project-title">CipherCheck</h3>
+                <p class="project-desc">Cybersecurity tools comparison site with transparent scoring, an AI security quiz, DNS leak test, password strength checker, and HIBP breach lookup, backed by automated tests and analytics.</p>
                 <div class="tags">
                   <span class="tag">Next.js</span>
                   <span class="tag">TypeScript</span>
-                  <span class="tag">Supabase</span>
-                  <span class="tag">Zod</span>
-                  <span class="tag">AI Workflow</span>
+                  <span class="tag">Groq</span>
+                  <span class="tag">PostHog</span>
                 </div>
               </div>
               <span class="arrow">↗</span>
@@ -583,21 +594,6 @@
                   <span class="tag">Kotlin</span>
                   <span class="tag">Jetpack Compose</span>
                   <span class="tag">MVVM</span>
-                  <span class="tag">Android APIs</span>
-                </div>
-              </div>
-              <span class="arrow">↗</span>
-            </a>
-
-            <a class="project-card" href="https://github.com/trinayanswarup/CipherCheck" target="_blank">
-              <div>
-                <h3 class="project-title">CipherCheck</h3>
-                <p class="project-desc">Cybersecurity tools comparison site with transparent affiliate scoring, AI security quiz, DNS leak test, password strength checker, and HIBP breach lookup, backed by automated tests and analytics.</p>
-                <div class="tags">
-                  <span class="tag">Next.js</span>
-                  <span class="tag">TypeScript</span>
-                  <span class="tag">Groq</span>
-                  <span class="tag">PostHog</span>
                 </div>
               </div>
               <span class="arrow">↗</span>
@@ -611,7 +607,7 @@
           <div class="about-text">
             <p>I'm a Computer Engineering student at Vilnius Tech. Most of my work sits at the intersection of product thinking and implementation.</p>
             <p>I adapt quickly to the project in front of me. That usually means understanding the business goal, choosing the stack that fits the constraint, and building something that is actually usable.</p>
-            <p>I've built across Next.js frontends, Go GraphQL backends, Kotlin Android apps, and AI-powered workflows. I care most about practical systems that are useful, deployable, and realistic to maintain.</p>
+            <p>I've built across Next.js frontends, Go and Python backends, Kotlin Android apps, and AI-assisted workflows — including real database schema design, transactional data integrity, and automated testing that catches bugs before they ship. I use AI tools like Claude Code daily to move fast, but I review, test, and debug everything before calling it done.</p>
           </div>
 
           <div class="skills">
@@ -619,14 +615,16 @@
             <span class="skill">TypeScript</span>
             <span class="skill">React</span>
             <span class="skill">Go</span>
+            <span class="skill">Python</span>
+            <span class="skill">FastAPI</span>
             <span class="skill">GraphQL</span>
             <span class="skill">Kotlin</span>
             <span class="skill">Jetpack Compose</span>
-            <span class="skill">Supabase</span>
             <span class="skill">PostgreSQL</span>
+            <span class="skill">Supabase</span>
+            <span class="skill">MCP</span>
             <span class="skill">Groq</span>
             <span class="skill">Gemini</span>
-            <span class="skill">Tavily</span>
             <span class="skill">Vercel</span>
           </div>
         </section>
